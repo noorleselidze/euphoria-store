@@ -1,0 +1,15 @@
+<app-header></app-header>
+
+<h2>Shop</h2>
+
+<div class="product-grid">
+  <div
+    class="product-card"
+    *ngFor="let product of products"
+    (click)="openProduct(product.id)"
+  >
+    <img [src]="product.image" alt="product" />
+    <h3>{{ product.title }}</h3>
+    <p>${{ product.price }}</p>
+  </div>
+</div>

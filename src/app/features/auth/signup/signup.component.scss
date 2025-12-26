@@ -1,0 +1,169 @@
+.signup-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #ffffff;
+}
+
+.signup-wrapper {
+  width: 100%;
+  max-width: 1200px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  min-height: 700px;
+}
+
+/* LEFT IMAGE */
+.signup-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* RIGHT FORM */
+.signup-form {
+  padding: 80px 70px;
+  display: flex;
+  flex-direction: column;
+}
+
+.signup-form h1 {
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  color: #7a7a7a;
+  margin-bottom: 30px;
+}
+
+/* Social buttons */
+.social-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 12px;
+  border-radius: 8px;
+  background: #fff;
+  border: 1px solid #ddd;
+  font-weight: 600;
+  cursor: pointer;
+  margin-bottom: 12px;
+}
+
+.social-btn img {
+  width: 18px;
+}
+
+/* Divider */
+.divider {
+  text-align: center;
+  margin: 24px 0;
+  position: relative;
+}
+
+.divider span {
+  background: #fff;
+  padding: 0 12px;
+  color: #aaa;
+}
+
+.divider::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 50%;
+  height: 1px;
+  background: #e0e0e0;
+  z-index: -1;
+}
+
+/* Inputs */
+label {
+  font-size: 14px;
+  margin-bottom: 6px;
+}
+
+input {
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  margin-bottom: 16px;
+  font-size: 14px;
+}
+
+.password-field {
+  position: relative;
+}
+
+.password-field .hide {
+  position: absolute;
+  right: 14px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 13px;
+  color: #6a6a6a;
+  cursor: pointer;
+}
+
+.password-hint {
+  font-size: 12px;
+  color: #888;
+  margin-bottom: 16px;
+}
+
+/* Checkboxes */
+.checkbox {
+  display: flex;
+  gap: 10px;
+  font-size: 14px;
+  margin-bottom: 12px;
+}
+
+.checkbox a {
+  color: #8a33fd;
+  text-decoration: none;
+}
+
+/* Sign up button */
+.signup-btn {
+  margin-top: 20px;
+  padding: 14px;
+  background: #8a33fd;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* Login link */
+.login-link {
+  margin-top: 20px;
+  font-size: 14px;
+}
+
+.login-link a {
+  color: #8a33fd;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .signup-wrapper {
+    grid-template-columns: 1fr;
+  }
+
+  .signup-image {
+    display: none;
+  }
+
+  .signup-form {
+    padding: 40px 24px;
+  }
+}

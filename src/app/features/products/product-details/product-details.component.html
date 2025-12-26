@@ -1,0 +1,11 @@
+<app-header></app-header>
+
+<div *ngIf="product">
+  <h2>{{ product.title }}</h2>
+  <img [src]="product.image" alt="product" />
+  <p>Price: ${{ product.price }}</p>
+</div>
+
+<div *ngIf="!product">
+  <p>Product not found</p>
+</div>
